@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Driver View – Rider-1</title>
+
+  <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <strong>Driver View (You)</strong>
+</header>
+<div id="issuePanel" style="
+ position:absolute;
+ top:70px;
+ left:10px;
+ z-index:10;
+ background:white;
+ padding:10px;
+ border-radius:8px;
+ box-shadow:0 1px 4px rgba(0,0,0,.3);
+ font-size:13px;
+">
+<strong>⚠️ Report Issue</strong><br/><br/>
+<button class="issue" data-type="blocked">🚧 Road Blocked</button><br/>
+<button class="issue" data-type="traffic">🚗 Heavy Traffic</button><br/>
+<button class="issue" data-type="flood">🌧️ Flooding</button><br/>
+<button class="issue" data-type="accident">💥 Accident</button><br/>
+<button class="issue" data-type="vehicle">🛠️ Vehicle Issue</button>
+</div>
+
+<div id="driverStatus" style="
+ position:absolute;
+ top:230px;
+ left:10px;
+ z-index:10;
+ background:white;
+ padding:8px;
+ border-radius:6px;
+ font-size:13px;
+ box-shadow:0 1px 4px rgba(0,0,0,.2)
+"></div>
+<div id="map"></div>
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+<script src="js/driver.js"></script>
+
+</body>
+</html>

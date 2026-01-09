@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin – Delivery Optimizer</title>
+
+  <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <strong>Admin Dashboard</strong>
+</header>
+<div style="padding:10px;background:#e0f2fe">
+  <strong>Weather Status</strong>
+  <div id="weatherBox">Loading weather...</div>
+</div>
+<div style="padding:10px;background:#fef3c7">
+  <strong>Route Test (Admin)</strong><br><br>
+
+  <input id="routeFrom" placeholder="From (e.g. Mehdipatnam)">
+  <input id="routeTo" placeholder="To (e.g. Gachibowli)">
+  <button onclick="calculateRoutes()">Generate Routes</button>
+
+  <div id="routeResults" style="margin-top:8px"></div>
+</div>
+
+<div style="padding:10px;background:#f3f4f6">
+  <strong>Add Order</strong><br><br>
+
+  <input id="orderName" placeholder="Customer Name">
+  <input id="orderAddress" placeholder="Customer Area (e.g. Gachibowli)">
+  
+  <select id="orderPriority">
+    <option value="HIGH">HIGH</option>
+    <option value="MEDIUM">MEDIUM</option>
+    <option value="LOW">LOW</option>
+  </select>
+
+  <button onclick="addOrder()">Add Order</button>
+
+  <div id="ordersList" style="margin-top:10px"></div>
+</div>
+
+<div id="map"></div>
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+<script src="js/admin.js"></script>
+
+</body>
+</html>
